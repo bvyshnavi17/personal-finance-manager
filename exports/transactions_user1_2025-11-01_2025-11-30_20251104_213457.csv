@@ -1,0 +1,3 @@
+id,type,category,amount,date,description
+5,expense,food,4800.0,2025-11-03,groceries1
+6,expense,food,400.0,2025-11-05,groceries2
